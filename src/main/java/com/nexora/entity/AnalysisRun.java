@@ -6,7 +6,11 @@ import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "analysis_runs")
-@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class AnalysisRun {
 
     @Id
@@ -17,7 +21,7 @@ public class AnalysisRun {
     @JoinColumn(name = "user_id", nullable = false)
     private User user;
 
-    @Column(name = "input_snapshot", columnDefinition = "LONGTEXT")
+    @Column(name = "input_snapshot", columnDefinition = "TEXT")
     private String inputSnapshot;
 
     @Column(name = "scoring_version", length = 20)
@@ -28,7 +32,7 @@ public class AnalysisRun {
     @Builder.Default
     private String status = "COMPLETED";
 
-    @Column(name = "portfolio_summary", columnDefinition = "LONGTEXT")
+    @Column(name = "portfolio_summary", columnDefinition = "TEXT")
     private String portfolioSummary;
 
     @Column(name = "market_data_as_of")

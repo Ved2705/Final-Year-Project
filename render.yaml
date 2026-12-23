@@ -14,7 +14,7 @@ services:
       - key: PORT
         value: 10000
       - key: SPRING_DATASOURCE_URL
-        sync: false # Set in Render dashboard: jdbc:mysql://<host>:<port>/<dbname>?useSSL=true&allowPublicKeyRetrieval=true
+        sync: false # Set in Render dashboard (Neon JDBC): jdbc:postgresql://<host>/neondb?sslmode=require
       - key: SPRING_DATASOURCE_USERNAME
         sync: false
       - key: SPRING_DATASOURCE_PASSWORD

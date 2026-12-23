@@ -23,7 +23,7 @@ public class SupportTicket {
     @Column(nullable = false)
     private String subject;
 
-    @Column(nullable = false, columnDefinition = "LONGTEXT")
+    @Column(nullable = false, columnDefinition = "TEXT")
     private String description;
 
     @Enumerated(EnumType.STRING)

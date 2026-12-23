@@ -6,7 +6,11 @@ import java.time.LocalDateTime;
 
 @Entity
 @Table(name = "ai_interaction_logs")
-@Getter @Setter @NoArgsConstructor @AllArgsConstructor @Builder
+@Getter
+@Setter
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
 public class AIInteractionLog {
 
     @Id
@@ -26,10 +30,10 @@ public class AIInteractionLog {
     @Column(name = "model", length = 50)
     private String model;
 
-    @Column(name = "user_question", columnDefinition = "LONGTEXT")
+    @Column(name = "user_question", columnDefinition = "TEXT")
     private String userQuestion;
 
-    @Column(name = "ai_response", columnDefinition = "LONGTEXT")
+    @Column(name = "ai_response", columnDefinition = "TEXT")
     private String aiResponse;
 
     @Column(name = "latency_ms")

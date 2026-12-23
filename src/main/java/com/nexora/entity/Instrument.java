@@ -31,7 +31,7 @@ public class Instrument {
     @Column(nullable = false, length = 80)
     private String industry;
 
-    @Column(columnDefinition = "LONGTEXT")
+    @Column(columnDefinition = "TEXT")
     private String description;
 
     @Column(name = "current_price", precision = 12, scale = 2)

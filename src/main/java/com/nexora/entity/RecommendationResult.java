@@ -48,19 +48,19 @@ public class RecommendationResult {
     @Column(name = "portfolio_fit_label", length = 100)
     private String portfolioFitLabel;
 
-    @Column(name = "reasons_json", columnDefinition = "LONGTEXT")
+    @Column(name = "reasons_json", columnDefinition = "TEXT")
     private String reasonsJson;
 
-    @Column(name = "risks_json", columnDefinition = "LONGTEXT")
+    @Column(name = "risks_json", columnDefinition = "TEXT")
     private String risksJson;
 
-    @Column(name = "score_breakdown_json", columnDefinition = "LONGTEXT")
+    @Column(name = "score_breakdown_json", columnDefinition = "TEXT")
     private String scoreBreakdownJson;
 
-    @Column(name = "data_quality_flags_json", columnDefinition = "LONGTEXT")
+    @Column(name = "data_quality_flags_json", columnDefinition = "TEXT")
     private String dataQualityFlagsJson;
 
-    @Column(name = "ai_explanation_json", columnDefinition = "LONGTEXT")
+    @Column(name = "ai_explanation_json", columnDefinition = "TEXT")
     private String aiExplanationJson;
 
     @Column(name = "created_at", updatable = false)

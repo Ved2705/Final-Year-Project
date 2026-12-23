@@ -22,7 +22,7 @@ public class Startup {
     @Column(unique = true, nullable = false, length = 100)
     private String name;
 
-    @Column(columnDefinition = "LONGTEXT")
+    @Column(columnDefinition = "TEXT")
     private String description;
 
     @Column(length = 50)
